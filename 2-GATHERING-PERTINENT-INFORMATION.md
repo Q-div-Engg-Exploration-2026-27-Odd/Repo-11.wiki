@@ -45,3 +45,6 @@ IMAGE 1
 
 PRODUCT LINK...
 https://www.amazon.in/vdp/1f4d413a1a7b4259af4cd3579a72b14d? aci=amzn1.ive.seller.video.1f4d413a1a7b4259af4cd3579a72b14d&product=B09B5DRJQY&ref=cm_sw_cp_r_ib_dt_38lh90DwkIVCx
+
+VIDEO LINK
+https://youtu.be/6Y7rJdc0ZoI
