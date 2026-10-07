@@ -38,13 +38,5 @@ IMAGE 1
 <img width="560" height="600" alt="WhatsApp Image 2026-10-07 at 11 36 25 AM" src="https://github.com/user-attachments/assets/0f6b75c8-ea79-4c11-9e2a-2e2ef1cd2e45" />
   
 
- IMAGE 2
-
-<img width="550" height="600" alt="WhatsApp Image 2026-10-07 at 11 42 52 AM" src="https://github.com/user-attachments/assets/d6d6457d-20b0-46ea-9071-764a6fd7ce5c" />
-
-
-PRODUCT LINK...
-https://www.amazon.in/vdp/1f4d413a1a7b4259af4cd3579a72b14d? aci=amzn1.ive.seller.video.1f4d413a1a7b4259af4cd3579a72b14d&product=B09B5DRJQY&ref=cm_sw_cp_r_ib_dt_38lh90DwkIVCx
-
 VIDEO LINK
 https://youtu.be/6Y7rJdc0ZoI
