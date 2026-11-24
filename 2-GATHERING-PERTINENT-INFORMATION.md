@@ -3,7 +3,7 @@
 | Sl. No. | Pertinent Information | Details |
 |:------:|------------------------|---------|
 | 1 | Type of Food | Fruits and vegetables |
-| 2 | Washing Method | Water spraying / agitation |
+| 2 | Washing Method | ozone cleaning / agitation |
 | 3 | Water Requirement | Minimum water consumption |
 | 4 | Washing Time | Short washing cycle |
 | 5 | Food Capacity | Suitable quantity of food per cycle |
