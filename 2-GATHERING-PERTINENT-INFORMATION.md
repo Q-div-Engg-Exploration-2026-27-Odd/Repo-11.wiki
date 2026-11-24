@@ -22,7 +22,7 @@
 
 Gathering pertinent information is an important step in designing a food washing machine. Information is collected about the type of food to be washed, the amount of dirt present, the required washing time, water requirement, and suitable washing methods. Fruits and vegetables such as carrots, potatoes, tomatoes, apples, and leafy vegetables can be considered.
 
-The machine should use a suitable **washing mechanism** to remove dirt, dust, and other impurities from the food. Water spraying, rotating brushes, or agitation can be used depending on the type of food. The washing process should be effective while preventing damage to the food.
+The machine should use a suitable **washing mechanism** to remove dirt, dust, and other impurities from the food. Ozone generating, rotating brushes, or agitation can be used depending on the type of food. The washing process should be effective while preventing damage to the food.
 
 Information about the required **components** is also gathered. A geared motor can be used to operate the rotating mechanism or conveyor, while a sensor such as an IR or photoelectric sensor can detect the presence of food. A microcontroller such as an ESP32 can be used to control the different operations of the machine.
 
